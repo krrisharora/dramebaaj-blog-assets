@@ -276,7 +276,7 @@ document.addEventListener('DOMContentLoaded',function(){
   var path=location.pathname, isPost=/\.html$/.test(path), isHome=(path==='/'||path==='')&&!/updated-max|max-results|[?&]q=|label/.test(location.search);
   document.body.classList.add(isPost?'db-post':'db-list');
   if(/^\/p\//.test(path))document.body.classList.add('db-page');
-  var pcov=document.querySelector('.dbc-hero > img'), pcard=document.querySelector('.post-outer-container');
+  var pcov=document.querySelector('.dbc-hero > img')||(isPost&&document.querySelector('.post-outer-container .post-body img[width="1200"]')), pcard=document.querySelector('.post-outer-container');
   if(pcov&&pcard){pcov.className='db-page-cover';pcard.insertBefore(pcov,pcard.firstChild);}
   var C='https://dramebaaj.com/ai-video-creation-course-self-paced', L='https://dramebaaj.com/ai-video-creation-course',
       E='https://dramebaaj.com/editing-os/', A='/p/about-krishan-kant-arora-and-dramebaaj.html', PC='/p/ai-video-creation-course-self-paced.html', PL='/p/ai-video-creation-course-live.html', PE='/p/dramebaaj-editing-os.html',
