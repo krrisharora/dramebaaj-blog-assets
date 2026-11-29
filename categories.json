@@ -1,0 +1,18 @@
+[
+  {"label": "Script Writing", "title": "Scripts and Hooks", "icon": "edit_note", "c1": "#4c1d95", "c2": "#7c3aed",
+   "blurb": "Hooks that stop the scroll, video ideas, story structure and turning articles into reel scripts."},
+  {"label": "AI Images", "title": "AI Images", "icon": "palette", "c1": "#831843", "c2": "#db2777",
+   "blurb": "Image prompts, same face in every shot, choosing a style and fixing images that look wrong."},
+  {"label": "AI Video", "title": "AI Video", "icon": "movie", "c1": "#1e3a8a", "c2": "#2563eb",
+   "blurb": "Image to video, camera moves, brand ads, B-roll, cartoons, web series and talking avatars."},
+  {"label": "Voice and Music", "title": "Voice and Music", "icon": "graphic_eq", "c1": "#134e4a", "c2": "#0d9488",
+   "blurb": "Natural voiceovers, cloning your own voice safely, background music and AI songs."},
+  {"label": "Editing", "title": "Editing and Publishing", "icon": "content_cut", "c1": "#7c2d12", "c2": "#ea580c",
+   "blurb": "Captions, subtitles, phone editing and export settings that keep your quality."},
+  {"label": "Creator Career", "title": "Creator Career", "icon": "rocket_launch", "c1": "#14532d", "c2": "#16a34a",
+   "blurb": "Faceless channel ideas, building a portfolio and pricing your first paid project."},
+  {"label": "AI Tools", "title": "AI Tools and Basics", "icon": "construction", "c1": "#312e81", "c2": "#0891b2",
+   "blurb": "Which free tool does what, and how to check credits and limits before you start."},
+  {"label": "Schools and Parents", "title": "AI for Schools and Parents", "icon": "school", "c1": "#701a75", "c2": "#c026d3",
+   "blurb": "Safe AI for students, teachers and families: deepfakes, school projects and lesson videos."}
+]
