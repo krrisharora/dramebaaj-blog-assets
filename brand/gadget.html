@@ -213,6 +213,24 @@ a.dbc-btn.dark{background:#5b21b6;color:#fff!important}
 .db-page-cover{display:block;width:calc(100% + 104px)!important;max-width:none!important;height:auto!important;margin:-44px -52px 30px!important;border-radius:20px 20px 0 0!important;box-shadow:none!important;border:0!important}
 @media(max-width:700px){.db-page-cover{width:calc(100% + 40px)!important;margin:-26px -20px 22px!important;border-radius:0!important}}
 @media(max-width:640px){.db-page-cover{width:calc(100% + 48px)!important;margin:-26px -24px 22px!important}}
+/*course cards*/
+.db-courses{margin:0 0 48px}
+.db-course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.db-course{display:flex;flex-direction:column;background:#fff;border:1px solid #e5e7eb;border-radius:20px;overflow:hidden;text-decoration:none!important;color:#1f2937!important;box-shadow:0 8px 24px rgba(15,23,42,.06);transition:transform .2s,box-shadow .2s}
+.db-course:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,23,42,.14)}
+.db-course-img{position:relative;aspect-ratio:16/9;background:#1e1b4b;overflow:hidden}
+.db-course-img img{width:100%;height:100%;object-fit:cover;display:block}
+.db-course-img span{position:absolute;left:12px;top:12px;background:#fff;color:#4c1d95;font:700 11px 'Inter',sans-serif;letter-spacing:.04em;border-radius:999px;padding:5px 10px}
+.db-course-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.db-course h3{font:600 20px/1.25 'Fredoka','Inter',sans-serif!important;margin:0 0 6px!important;color:#0f1729!important}
+.db-course p{font:400 14px/1.55 'Inter',sans-serif;color:#475569;margin:0 0 14px}
+.db-course-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.db-course-foot b{font:600 22px 'Fredoka',sans-serif;color:#5b21b6}
+.db-course-foot s{font:400 13px 'Inter',sans-serif;color:#94a3b8;margin-left:6px}
+.db-course-foot em{font:600 14px 'Inter',sans-serif;font-style:normal;color:#fff;background:#5b21b6;border-radius:999px;padding:8px 14px;white-space:nowrap}
+.db-course.main{border:2px solid #7c3aed}
+@media(max-width:1024px){.db-course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.db-course-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;gap:14px;margin:0 -24px;padding:4px 24px 14px;scrollbar-width:none}.db-course-grid::-webkit-scrollbar{display:none}.db-course-grid:after{content:'';flex:0 0 10px}.db-course{flex:0 0 84%;scroll-snap-align:start}.db-course:hover{transform:none}}
 /*categories*/
 .db-cats{margin:0 0 48px}
 .db-cats-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 18px}
@@ -290,6 +308,16 @@ document.addEventListener('DOMContentLoaded',function(){
         '<div class="db-hero-stats"><span><b>150K+</b>@kka.history followers</span><span><b>500+</b>learners taught 1-on-1</span><span><b>4</b>countries with brand clients</span></div>';
       h.id='db-latest';
       h.parentNode.insertBefore(hero,h);
+
+      var courses=[
+        {u:'/p/ai-video-creation-course-self-paced.html',img:'https://cdn.dramebaaj.com/uploads/1790699249750-409467687-ChatGPT_Image_Sep_29__2026__09_57_19_PM.webp',tag:'MOST POPULAR \u00b7 SELF PACED',t:'AI Video Creator Program: Self Paced',d:'Recorded lessons from topic to final edit, 3 live doubt sessions, certificate and lifetime access.',p:'\u20b9999',o:'\u20b91,499',main:1},
+        {u:'/p/ai-video-creation-course-live.html',img:'https://cdn.dramebaaj.com/uploads/1775037560534-694491309-Learn_Create_Viral_202604011528.webp',tag:'LIVE \u00b7 1-ON-1',t:'AI Video Creator Program: Live Mentorship',d:'20 private live sessions at your chosen time, real client projects and 1 year of Editing OS free.',p:'\u20b95,999',o:'\u20b99,999'},
+        {u:'/p/dramebaaj-editing-os.html',img:'https://dramebaaj.com/editing-os/assets/walkthrough-poster.jpg',tag:'AI REEL EDITOR',t:'Dramebaaj Editing OS',d:'Raw clips in, finished reel out: cuts, captions, motion graphics and sound, inside Claude or Antigravity.',p:'\u20b9499/mo',o:'\u20b9999'}];
+      var cs=document.createElement('section'); cs.className='db-courses'; cs.id='db-courses';
+      cs.innerHTML='<div class="db-cats-head"><h2 class="db-section-title">Courses and tools</h2><span>Learn with Krishan</span></div><div class="db-course-grid">'+
+        courses.map(function(c){return '<a class="db-course'+(c.main?' main':'')+'" href="'+c.u+'"><div class="db-course-img"><img src="'+c.img+'" alt="'+c.t+'" loading="lazy"><span>'+c.tag+'</span></div>'+
+          '<div class="db-course-body"><h3>'+c.t+'</h3><p>'+c.d+'</p><div class="db-course-foot"><div><b>'+c.p+'</b><s>'+c.o+'</s></div><em>View details \u2192</em></div></div></a>';}).join('')+'</div>';
+      hero.parentNode.insertBefore(cs,hero.nextSibling);
     }
   }
 
