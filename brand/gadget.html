@@ -191,6 +191,24 @@ a.dbc-btn.dark{background:#5b21b6;color:#fff!important}
 .db-post .post-body img[width="1200"]{width:calc(100% + 48px)!important;max-width:none!important;margin:0 -24px 1em!important;border-radius:0!important}
 .db-post .db-cta-card,.db-post .db-takeaways,.db-post .db-toc,.db-post .db-related,.db-post .post-body pre{margin-left:-24px!important;margin-right:-24px!important;border-radius:0!important;border-left:0!important;border-right:0!important}
 .db-post .db-cats-post{margin-top:32px}}
+/*popular posts*/
+.PopularPosts{background:none!important;padding:0!important;margin:44px 0 0!important;box-shadow:none!important;border:0!important}
+.PopularPosts>h3.title{font:600 28px 'Fredoka','Inter',sans-serif!important;color:#0f1729!important;margin:0 0 18px!important;padding:0!important;text-transform:none!important}
+.db-pop-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.db-pop-grid>article.post{background:#fff;border:1px solid #e5e7eb!important;border-radius:18px;overflow:hidden;margin:0!important;padding:0!important;display:flex;flex-direction:column;box-sizing:border-box;min-width:0;transition:transform .2s,box-shadow .2s}
+.db-pop-grid>article.post:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(15,23,41,.10)}
+.db-pop-grid .db-pop-img{display:block;aspect-ratio:1200/630;overflow:hidden;background:#eef2ff}
+.db-pop-grid .db-pop-img img{width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;display:block;margin:0!important}
+.db-pop-grid .post-title{font:600 18px/1.3 'Fredoka','Inter',sans-serif!important;margin:14px 18px 6px!important}
+.db-pop-grid .post-title a{color:#0f1729!important;text-decoration:none!important}
+.db-pop-grid .post-header{margin:0 18px!important;font-size:13px}
+.db-pop-grid .post-header time,.db-pop-grid .post-header a{color:#64748b!important;font-style:normal!important}
+.db-pop-grid .item-thumbnail,.db-pop-grid .jump-link,.db-pop-grid .post-footer,.db-pop-grid .snippet-fade{display:none!important}
+.db-pop-grid .item-content{margin:8px 18px 18px!important}
+.db-pop-grid .popular-posts-snippet,.db-pop-grid .snippet-item{font-size:14px!important;line-height:1.55!important;color:#475569!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-height:none!important}
+.db-pop-grid .post-share-buttons,.db-pop-grid .byline:not(.post-timestamp){display:none!important}
+@media(max-width:1024px){.db-pop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.db-pop-grid{grid-template-columns:1fr;gap:18px}.db-pop-grid>article.post{margin:0 -24px!important;border-radius:0;border-left:0!important;border-right:0!important}.PopularPosts>h3.title{font-size:24px!important}}
 /*categories*/
 .db-cats{margin:0 0 48px}
 .db-cats-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 18px}
@@ -333,6 +351,20 @@ document.addEventListener('DOMContentLoaded',function(){
       b.className+=' db-cats-bottom'; blog.appendChild(b);
     }
   }
+
+  /* Blogger's popular posts widget -> card grid with full covers */
+  document.querySelectorAll('.PopularPosts').forEach(function(w){
+    var t=w.querySelector('h3.title'); if(t)t.textContent='Popular tutorials';
+    var arts=w.querySelectorAll('article.post'); if(!arts.length)return;
+    arts[0].parentNode.classList.add('db-pop-grid');
+    arts.forEach(function(a){
+      var im=a.querySelector('.item-thumbnail img'), l=a.querySelector('.post-title a'); if(!im||!l)return;
+      var box=document.createElement('a'); box.className='db-pop-img'; box.href=l.href;
+      var i=document.createElement('img'); i.alt=l.textContent.trim(); i.loading='lazy';
+      i.src=(im.getAttribute('src')||'').replace(/=[^/]*$/,'')+'=w800-h420-p-k-no-nu';
+      box.appendChild(i); a.insertBefore(box,a.firstChild);
+    });
+  });
   var foot=document.createElement('footer'); foot.className='db-foot';
   foot.innerHTML='<div class="db-foot-in"><div><img src="'+LOGO+'" alt="Dramebaaj"><p style="margin-top:14px">Simple AI video creation tutorials by Krishan Kant Arora, founder of Dramebaaj Technologies Pvt Ltd, Ghaziabad, India.</p></div>'+
     '<div><h4>Learn</h4><a href="'+PC+'">Self-paced course</a><a href="'+PL+'">Live 1-on-1 mentorship</a><a href="'+PE+'">Editing OS</a></div>'+
