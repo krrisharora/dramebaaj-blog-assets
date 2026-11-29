@@ -249,12 +249,12 @@ document.addEventListener('DOMContentLoaded',function(){
     var bg=function(c){return 'background:linear-gradient(135deg,'+c.c1+','+c.c2+')';};
     function strip(title,sub,cur){
       var sec=document.createElement('section'); sec.className='db-cats'; sec.id='db-topics';
-      sec.innerHTML='<div class="db-cats-head"><h2 class="db-section-title">'+esc(title)+'</h2><span>'+esc(sub)+'</span></div><div class="db-cat-grid">'+
+      sec.innerHTML='<div class="db-cats-head"><h2 class="db-section-title">'+esc(title)+'</h2><span>'+sub+'</span></div><div class="db-cat-grid">'+
         cats.map(function(c){var i=info[c.label];
           return '<a class="db-cat'+(c.label===cur?' on':'')+'" href="'+catHref(c)+'" style="'+bg(c)+'">'+
             '<span class="db-ms db-cat-bg" aria-hidden="true">'+c.icon+'</span><span class="db-ms db-cat-ic" aria-hidden="true">'+c.icon+'</span>'+
-            '<h3>'+esc(c.title)+'</h3><p>'+esc(c.blurb)+'</p><div class="db-cat-foot"><span>'+(i.n?i.n+(i.n>1?' tutorials':' tutorial')+' →':'Explore →')+'</span>'+
-            '<span class="db-cat-thumbs">'+i.thumbs.map(function(u){return '<img src="'+u+'" alt="" loading="lazy">';}).join('')+'</span></div></a>';
+            '<h3>'+esc(c.title)+'</h3><p>'+esc(c.blurb)+'</p><div class="db-cat-foot"><span>'+(i.n?i.n+(i.n>1?' tutorials':' tutorial')+' \u2192':'Explore \u2192')+'</span>'+
+            '</div></a>';
         }).join('')+'</div>';
       return sec;
     }
@@ -267,16 +267,16 @@ document.addEventListener('DOMContentLoaded',function(){
       ps.className+=' db-cats-bottom db-cats-post';
       card.parentNode.insertBefore(ps,card.nextSibling);
     } else if(isHome){
-      title.parentNode.insertBefore(strip('Browse by topic',cats.length+' topics · pick where to start'),title);
+      title.parentNode.insertBefore(strip('Browse by topic',cats.length+' topics \u00b7 pick where to start'),title);
     } else {
       var c=null; cats.forEach(function(x){if(x.label.toLowerCase()===curLabel.toLowerCase())c=x;});
       var blog=posts.parentNode;
       if(c){
         document.body.classList.add('db-cat-page');
         var i=info[c.label], hero=document.createElement('section'); hero.className='db-cat-hero'; hero.setAttribute('style',bg(c));
-        hero.innerHTML='<span class="db-ms db-cat-bg" aria-hidden="true">'+c.icon+'</span><div class="db-cat-hero-txt"><span class="db-hero-tag">TOPIC · AI VIDEO CREATION TUTORIALS</span>'+
+        hero.innerHTML='<span class="db-ms db-cat-bg" aria-hidden="true">'+c.icon+'</span><div class="db-cat-hero-txt"><span class="db-hero-tag">TOPIC \u00b7 AI VIDEO CREATION TUTORIALS</span>'+
           '<h1>'+esc(c.title)+'</h1><p>'+esc(c.blurb)+'</p><div class="db-cat-hero-meta">'+(i.n?'<span>'+i.n+(i.n>1?' tutorials':' tutorial')+'</span>':'')+
-          '<a href="#db-topics">All topics ↓</a></div></div><div class="db-cat-stack">'+i.thumbs.slice().reverse().map(function(u){return '<img src="'+u.replace('w400-h210','w600-h315')+'" alt="">';}).join('')+'</div>';
+          '<a href="#db-topics">All topics \u2193</a></div></div><div class="db-cat-stack">'+[].slice.call(document.querySelectorAll('.db-card-img img'),0,3).reverse().map(function(im){return '<img src="'+im.src+'" alt="">';}).join('')+'</div>';
         title.parentNode.insertBefore(hero,title);
         title.textContent='All '+c.title+' tutorials';
         document.title=c.title+' tutorials | Dramebaaj';
