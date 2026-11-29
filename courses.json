@@ -1,0 +1,23 @@
+{
+  "ignore": ["https://dramebaaj.com/ai-masterclass/", "https://dramebaaj.com/workshop"],
+  "courses": [
+    {"key": "self-paced", "official": "https://dramebaaj.com/ai-video-creation-course-self-paced",
+     "u": "/p/ai-video-creation-course-self-paced.html",
+     "img": "https://cdn.dramebaaj.com/uploads/1790699249750-409467687-ChatGPT_Image_Sep_29__2026__09_57_19_PM.webp",
+     "tag": "MOST POPULAR · SELF PACED", "t": "AI Video Creator Program: Self Paced",
+     "d": "Recorded lessons from topic to final edit, 3 live doubt sessions, certificate and lifetime access.",
+     "p": "₹999", "o": "₹1,499", "main": 1},
+    {"key": "live", "official": "https://dramebaaj.com/ai-video-creation-course",
+     "u": "/p/ai-video-creation-course-live.html",
+     "img": "https://cdn.dramebaaj.com/uploads/1775037560534-694491309-Learn_Create_Viral_202604011528.webp",
+     "tag": "LIVE · 1-ON-1", "t": "AI Video Creator Program: Live Mentorship",
+     "d": "20 private live sessions at your chosen time, real client projects and 1 year of Editing OS free.",
+     "p": "₹5,999", "o": "₹9,999"},
+    {"key": "editing-os", "official": "https://dramebaaj.com/editing-os/",
+     "u": "/p/dramebaaj-editing-os.html",
+     "img": "https://cdn.dramebaaj.com/editing-os/page/assets/walkthrough-poster.jpg",
+     "tag": "AI REEL EDITOR", "t": "Dramebaaj Editing OS",
+     "d": "Raw clips in, finished reel out: cuts, captions, motion graphics and sound, inside Claude or Antigravity.",
+     "p": "₹499/mo", "o": "₹999"}
+  ]
+}

@@ -311,15 +311,19 @@ document.addEventListener('DOMContentLoaded',function(){
       h.id='db-latest';
       h.parentNode.insertBefore(hero,h);
 
-      var courses=[
-        {u:'/p/ai-video-creation-course-self-paced.html',img:'https://cdn.dramebaaj.com/uploads/1790699249750-409467687-ChatGPT_Image_Sep_29__2026__09_57_19_PM.webp',tag:'MOST POPULAR \u00b7 SELF PACED',t:'AI Video Creator Program: Self Paced',d:'Recorded lessons from topic to final edit, 3 live doubt sessions, certificate and lifetime access.',p:'\u20b9999',o:'\u20b91,499',main:1},
-        {u:'/p/ai-video-creation-course-live.html',img:'https://cdn.dramebaaj.com/uploads/1775037560534-694491309-Learn_Create_Viral_202604011528.webp',tag:'LIVE \u00b7 1-ON-1',t:'AI Video Creator Program: Live Mentorship',d:'20 private live sessions at your chosen time, real client projects and 1 year of Editing OS free.',p:'\u20b95,999',o:'\u20b99,999'},
-        {u:'/p/dramebaaj-editing-os.html',img:'https://dramebaaj.com/editing-os/assets/walkthrough-poster.jpg',tag:'AI REEL EDITOR',t:'Dramebaaj Editing OS',d:'Raw clips in, finished reel out: cuts, captions, motion graphics and sound, inside Claude or Antigravity.',p:'\u20b9499/mo',o:'\u20b9999'}];
+      var courses=[{"key":"self-paced","official":"https://dramebaaj.com/ai-video-creation-course-self-paced","u":"/p/ai-video-creation-course-self-paced.html","img":"https://cdn.dramebaaj.com/uploads/1790699249750-409467687-ChatGPT_Image_Sep_29__2026__09_57_19_PM.webp","tag":"MOST POPULAR \u00b7 SELF PACED","t":"AI Video Creator Program: Self Paced","d":"Recorded lessons from topic to final edit, 3 live doubt sessions, certificate and lifetime access.","p":"\u20b9999","o":"\u20b91,499","main":1},{"key":"live","official":"https://dramebaaj.com/ai-video-creation-course","u":"/p/ai-video-creation-course-live.html","img":"https://cdn.dramebaaj.com/uploads/1775037560534-694491309-Learn_Create_Viral_202604011528.webp","tag":"LIVE \u00b7 1-ON-1","t":"AI Video Creator Program: Live Mentorship","d":"20 private live sessions at your chosen time, real client projects and 1 year of Editing OS free.","p":"\u20b95,999","o":"\u20b99,999"},{"key":"editing-os","official":"https://dramebaaj.com/editing-os/","u":"/p/dramebaaj-editing-os.html","img":"https://cdn.dramebaaj.com/editing-os/page/assets/walkthrough-poster.jpg","tag":"AI REEL EDITOR","t":"Dramebaaj Editing OS","d":"Raw clips in, finished reel out: cuts, captions, motion graphics and sound, inside Claude or Antigravity.","p":"\u20b9499/mo","o":"\u20b9999"}];
+      /* course list lives in brand/courses.json (copied to the assets repo); this copy is the fallback */
+      var drawCourses=function(list){
+        var old=document.getElementById('db-courses'); if(old)old.remove();
       var cs=document.createElement('section'); cs.className='db-courses'; cs.id='db-courses';
       cs.innerHTML='<div class="db-cats-head"><h2 class="db-section-title">Courses and tools</h2><span>Learn with Krishan</span></div><div class="db-course-grid">'+
-        courses.map(function(c){return '<a class="db-course'+(c.main?' main':'')+'" href="'+c.u+'"><div class="db-course-img"><img src="'+c.img+'" alt="'+c.t+'" loading="lazy"><span>'+c.tag+'</span></div>'+
+        list.map(function(c){return '<a class="db-course'+(c.main?' main':'')+'" href="'+c.u+'"><div class="db-course-img"><img src="'+c.img+'" alt="'+c.t+'" loading="lazy"><span>'+c.tag+'</span></div>'+
           '<div class="db-course-body"><h3>'+c.t+'</h3><p>'+c.d+'</p><div class="db-course-foot"><div><b>'+c.p+'</b><s>'+c.o+'</s></div><em>View details \u2192</em></div></div></a>';}).join('')+'</div>';
       hero.parentNode.insertBefore(cs,hero.nextSibling);
+      };
+      drawCourses(courses);
+      fetch('https://cdn.jsdelivr.net/gh/krrisharora/dramebaaj-blog-assets@main/courses.json').then(function(r){if(!r.ok)throw 0;return r.json();})
+        .then(function(j){if(j&&j.courses&&j.courses.length&&JSON.stringify(j.courses)!==JSON.stringify(courses))drawCourses(j.courses);}).catch(function(){});
     }
   }
 
