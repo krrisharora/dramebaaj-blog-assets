@@ -287,7 +287,7 @@ document.addEventListener('DOMContentLoaded',function(){
   document.body.classList.add(isPost?'db-post':'db-list');
   if(/^\/p\//.test(path))document.body.classList.add('db-page');
   document.querySelectorAll('.db-author img.db-avatar').forEach(function(i){i.src='https://cdn.jsdelivr.net/gh/krrisharora/dramebaaj-blog-assets@main/brand/krishan-640.jpg';i.loading='lazy';});
-  var pcov=document.querySelector('.dbc-hero > video, .dbc-hero > img')||(isPost&&document.querySelector('.post-outer-container .post-body img[width="1200"]')), pcard=document.querySelector('.post-outer-container');
+  var pcov=document.querySelector('.dbc-hero > video, .dbc-hero > img')||(window.matchMedia('(max-width:640px)').matches&&document.querySelector('.db-page .post-body img[src*="krishan-640"]'))||(isPost&&document.querySelector('.post-outer-container .post-body img[width="1200"]')), pcard=document.querySelector('.post-outer-container');
   if(pcov&&pcard){pcov.className='db-page-cover';pcard.insertBefore(pcov,pcard.firstChild);}
   var C='https://dramebaaj.com/ai-video-creation-course-self-paced', L='https://dramebaaj.com/ai-video-creation-course',
       E='https://dramebaaj.com/editing-os/', A='/p/about-krishan-kant-arora-and-dramebaaj.html', PC='/p/ai-video-creation-course-self-paced.html', PL='/p/ai-video-creation-course-live.html', PE='/p/dramebaaj-editing-os.html',
