@@ -359,7 +359,7 @@ document.addEventListener('DOMContentLoaded',function(){
         }).join('')+'</div>';
       return sec;
     }
-    var title=document.querySelector('.db-section-title');
+    var title=posts.parentNode.querySelector(':scope > .db-section-title')||document.querySelector('.db-section-title');
     if(isPost){
       var mine=null, tags=[].map.call(document.querySelectorAll('.post-outer-container a[rel=tag], .post-labels a'),function(a){return a.textContent.trim();});
       cats.forEach(function(x){if(tags.indexOf(x.label)>-1)mine=x;});
