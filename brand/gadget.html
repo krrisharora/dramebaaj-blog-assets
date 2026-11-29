@@ -143,6 +143,54 @@ body,.page_body{background:#f8fafc!important}
 .db-post .main-heading{display:none!important}
 .Attribution{display:none!important}
 .db-list .Blog .post-outer-container,.db-list .Blog .post-outer,.db-list .Blog .post{min-width:0;max-width:100%;box-sizing:border-box}/*cards*/
+/*course pages*/
+.dbc{font:400 17px/1.7 'Inter',sans-serif;color:#1f2937}
+.dbc h2{font:600 28px/1.2 'Fredoka','Inter',sans-serif!important;color:#0f1729;margin:44px 0 14px!important}
+.dbc-hero{border-radius:22px;padding:34px 32px;color:#fff;background:linear-gradient(135deg,#4c1d95,#7c3aed);position:relative;overflow:hidden}
+.dbc-hero.teal{background:linear-gradient(135deg,#0f172a,#1e3a8a 60%,#2563eb)}
+.dbc-hero.ink{background:linear-gradient(135deg,#111827,#3b0764 60%,#7c3aed)}
+.dbc-hero img{width:100%;height:auto;border-radius:14px;display:block;margin:0 0 22px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.dbc-hero .db-hero-tag{margin-bottom:14px}
+.dbc-hero p{color:rgba(255,255,255,.9);margin:0 0 18px}
+.dbc-pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.dbc-pills span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 12px;font:500 13px 'Inter',sans-serif}
+.dbc-price{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
+.dbc-price b{font:600 38px 'Fredoka',sans-serif}
+.dbc-price s{opacity:.65;font-size:18px}
+.dbc-price small{display:block;width:100%;opacity:.8;font-size:13px}
+a.dbc-btn{display:inline-block;background:#fff;color:#4c1d95!important;font:600 16px 'Inter',sans-serif;padding:14px 26px;border-radius:999px;text-decoration:none!important;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+a.dbc-btn.dark{background:#5b21b6;color:#fff!important}
+.dbc-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0 0}
+.dbc-stats div{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:16px;text-align:center;font:500 13px/1.4 'Inter',sans-serif;color:#64748b}
+.dbc-stats b{display:block;font:600 24px 'Fredoka',sans-serif;color:#5b21b6}
+.dbc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.dbc-card{background:#fff;border:1px solid #e5e7eb;border-radius:18px;overflow:hidden;font-size:15px;line-height:1.55}
+.dbc-card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.dbc-card img.wide{aspect-ratio:16/9}
+.dbc-card div{padding:14px 16px 16px}
+.dbc-card h3{font:600 18px 'Fredoka','Inter',sans-serif!important;margin:0 0 4px!important;color:#0f1729}
+.dbc-steps{counter-reset:s;list-style:none;padding:0!important;margin:0}
+.dbc-steps li{counter-increment:s;position:relative;background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:14px 18px 14px 64px;margin:0 0 10px!important}
+.dbc-steps li:before{content:counter(s);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:10px;background:#ede9fe;color:#5b21b6;font:600 16px/34px 'Fredoka',sans-serif;text-align:center}
+.dbc-steps li span{float:right;font:600 13px 'Inter',sans-serif;color:#7c3aed;background:#f5f3ff;border-radius:999px;padding:2px 10px;margin-left:8px}
+.dbc-two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.dbc-box{background:#f5f3ff;border-radius:18px;padding:20px 22px;font-size:15.5px}
+.dbc-box h3{font:600 19px 'Fredoka','Inter',sans-serif!important;margin:0 0 8px!important;color:#4c1d95}
+.dbc-box ul{margin:0}
+.dbc-faq details{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px 18px;margin:0 0 10px}
+.dbc-faq summary{font:600 16px 'Inter',sans-serif;color:#0f1729;cursor:pointer}
+.dbc-faq details p{margin:10px 0 0;font-size:15.5px}
+.dbc-end{margin:44px 0 10px;border-radius:22px;padding:30px;text-align:center;color:#fff;background:linear-gradient(135deg,#4c1d95,#9333ea)}
+.dbc-end h2{color:#fff!important;margin:0 0 8px!important}
+.dbc-end p{color:#ede9fe;margin:0 0 20px}
+.dbc-note{font-size:13px;color:#64748b}
+@media(max-width:700px){.dbc-hero{padding:26px 20px}.dbc-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.dbc-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.dbc-two{grid-template-columns:1fr}.dbc-steps li span{float:none;display:inline-block;margin:4px 0 0}.dbc h2{font-size:24px!important}.dbc-card div{padding:10px 12px 12px}.dbc-card h3{font-size:16px!important}}
+@media(max-width:640px){.db-list .blog-posts{gap:18px}.db-list .Blog .post-outer-container{margin:0 -24px!important;max-width:none!important;border-radius:0!important;border-left:0!important;border-right:0!important}.db-list .Blog .post-outer-container:hover{transform:none}
+.db-post .Blog .post-outer-container{margin:0 -24px!important;border-radius:0!important;border-left:0!important;border-right:0!important;padding:26px 24px!important}
+.dbc-hero,.dbc-end{margin-left:-24px;margin-right:-24px;border-radius:0}
+.db-post .post-body img[width="1200"]{width:calc(100% + 48px)!important;max-width:none!important;margin:0 -24px 1em!important;border-radius:0!important}
+.db-post .db-cta-card,.db-post .db-takeaways,.db-post .db-toc,.db-post .db-related,.db-post .post-body pre{margin-left:-24px!important;margin-right:-24px!important;border-radius:0!important;border-left:0!important;border-right:0!important}
+.db-post .db-cats-post{margin-top:32px}}
 /*categories*/
 .db-cats{margin:0 0 48px}
 .db-cats-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 18px}
@@ -151,7 +199,7 @@ body,.page_body{background:#f8fafc!important}
 .db-cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .db-cat{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:196px;padding:20px 20px 18px;border-radius:20px;color:#fff!important;text-decoration:none!important;box-sizing:border-box;box-shadow:0 8px 24px rgba(15,23,42,.10);transition:transform .2s,box-shadow .2s}
 .db-cat:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,23,42,.18)}
-.db-cat .db-ms{font-family:'Material Symbols Rounded';font-weight:normal;font-style:normal;line-height:1;letter-spacing:normal;text-transform:none;white-space:nowrap;direction:ltr;-webkit-font-feature-settings:'liga';font-feature-settings:'liga';-webkit-font-smoothing:antialiased}
+.db-ms{font-family:'Material Symbols Rounded';font-weight:normal;font-style:normal;line-height:1;letter-spacing:normal;text-transform:none;white-space:nowrap;direction:ltr;-webkit-font-feature-settings:'liga';font-feature-settings:'liga';-webkit-font-smoothing:antialiased}
 .db-cat-ic{width:44px;height:44px;border-radius:13px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;font-size:26px!important;margin-bottom:14px}
 .db-cat-bg{position:absolute;right:-18px;bottom:-26px;font-size:150px!important;opacity:.13;pointer-events:none}
 .db-cat h3{font:600 20px/1.2 'Fredoka','Inter',sans-serif!important;margin:0 0 6px!important;color:#fff!important}
@@ -181,18 +229,18 @@ body,.page_body{background:#f8fafc!important}
 .db-cats-post{border-top:0;padding-top:0;margin-top:40px}
 .db-cats-post .db-cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:1024px){.db-cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.db-cat-stack{display:none}}
-@media(max-width:700px){.db-cat-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -24px;padding:4px 24px 14px;scrollbar-width:none}.db-cat-grid::-webkit-scrollbar{display:none}.db-cat{flex:0 0 76%;scroll-snap-align:start;min-height:184px}.db-cats-head span{display:none}.db-cat-hero{border-radius:0;margin:0 -24px 32px;padding:34px 24px}.db-cat-hero h1{font-size:32px}.db-cat-hero p{font-size:16px}}
+@media(max-width:700px){.db-cat-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;gap:14px;margin:0 -24px;padding:4px 24px 14px;scrollbar-width:none}.db-cat-grid:after{content:'';flex:0 0 10px}.db-cat-grid::-webkit-scrollbar{display:none}.db-cat{flex:0 0 76%;scroll-snap-align:start;min-height:184px}.db-cats-head span{display:none}.db-cat-hero{border-radius:0;margin:0 -24px 32px;padding:34px 24px}.db-cat-hero h1{font-size:32px}.db-cat-hero p{font-size:16px}}
 </style>
 <script>
 document.addEventListener('DOMContentLoaded',function(){
   var path=location.pathname, isPost=/\.html$/.test(path), isHome=(path==='/'||path==='')&&!/updated-max|max-results|[?&]q=|label/.test(location.search);
   document.body.classList.add(isPost?'db-post':'db-list');
   var C='https://dramebaaj.com/ai-video-creation-course-self-paced', L='https://dramebaaj.com/ai-video-creation-course',
-      E='https://dramebaaj.com/editing-os/', A='/p/about-krishan-kant-arora-and-dramebaaj.html',
+      E='https://dramebaaj.com/editing-os/', A='/p/about-krishan-kant-arora-and-dramebaaj.html', PC='/p/ai-video-creation-course-self-paced.html', PL='/p/ai-video-creation-course-live.html', PE='/p/dramebaaj-editing-os.html',
       LOGO='https://cdn.jsdelivr.net/gh/krrisharora/dramebaaj-blog-assets@main/brand/logo.png';
   var nav=document.createElement('header'); nav.className='db-nav';
   nav.innerHTML='<div class="db-nav-in"><a class="db-nav-logo" href="/"><img src="'+LOGO+'" alt="Dramebaaj"></a>'+
-    '<nav class="db-nav-links"><a href="/">Tutorials</a><a href="'+C+'">Self-paced course</a><a href="'+L+'">Live 1-on-1</a><a href="'+E+'">Editing OS</a><a href="'+A+'">About</a></nav>'+
+    '<nav class="db-nav-links"><a href="/">Tutorials</a><a href="/#db-topics">Topics</a><a href="'+PC+'">Self-paced course</a><a href="'+PL+'">Live 1-on-1</a><a href="'+PE+'">Editing OS</a><a href="'+A+'">About</a></nav>'+
     '<a class="db-nav-cta" href="'+C+'">Start for ₹999</a><button class="db-nav-toggle" aria-label="Menu">☰</button></div>';
   document.body.insertBefore(nav,document.body.firstChild);
   nav.querySelector('.db-nav-toggle').onclick=function(){nav.querySelector('.db-nav-links').classList.toggle('open');};
@@ -287,7 +335,7 @@ document.addEventListener('DOMContentLoaded',function(){
   }
   var foot=document.createElement('footer'); foot.className='db-foot';
   foot.innerHTML='<div class="db-foot-in"><div><img src="'+LOGO+'" alt="Dramebaaj"><p style="margin-top:14px">Simple AI video creation tutorials by Krishan Kant Arora, founder of Dramebaaj Technologies Pvt Ltd, Ghaziabad, India.</p></div>'+
-    '<div><h4>Learn</h4><a href="'+C+'">Self-paced course</a><a href="'+L+'">Live 1-on-1 mentorship</a><a href="'+E+'">Editing OS</a></div>'+
+    '<div><h4>Learn</h4><a href="'+PC+'">Self-paced course</a><a href="'+PL+'">Live 1-on-1 mentorship</a><a href="'+PE+'">Editing OS</a></div>'+
     '<div><h4>Dramebaaj</h4><a href="'+A+'">About Krishan</a><a href="https://www.instagram.com/kka.history">@kka.history</a><a href="https://www.instagram.com/krishan_arora28/">@krishan_arora28</a><a href="https://dramebaaj.com">dramebaaj.com</a></div></div>'+
     '<div class="db-foot-bottom">© Dramebaaj Technologies Pvt Ltd</div>';
   document.body.appendChild(foot);
