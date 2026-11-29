@@ -189,7 +189,7 @@ a.dbc-btn.dark{background:#5b21b6;color:#fff!important}
 .db-post .Blog .post-outer-container{margin:0 -24px!important;border-radius:0!important;border-left:0!important;border-right:0!important;padding:26px 24px!important}
 .dbc-hero,.dbc-end{margin-left:-24px;margin-right:-24px;border-radius:0}
 .db-post .post-body img[width="1200"]{width:calc(100% + 48px)!important;max-width:none!important;margin:0 -24px 1em!important;border-radius:0!important}
-.db-post .db-cta-card,.db-post .db-takeaways,.db-post .db-toc,.db-post .db-related,.db-post .post-body pre{margin-left:-24px!important;margin-right:-24px!important;border-radius:0!important;border-left:0!important;border-right:0!important}
+.db-post .db-cta-card,.db-post .db-takeaways,.db-post .db-related,.db-post .post-body pre{margin-left:-24px!important;margin-right:-24px!important;border-radius:0!important;border-left:0!important;border-right:0!important}
 .db-post .db-cats-post{margin-top:32px}}
 /*popular posts*/
 .PopularPosts{background:none!important;padding:0!important;margin:44px 0 0!important;box-shadow:none!important;border:0!important}
@@ -209,6 +209,7 @@ a.dbc-btn.dark{background:#5b21b6;color:#fff!important}
 .db-pop-grid .post-share-buttons,.db-pop-grid .byline:not(.post-timestamp){display:none!important}
 @media(max-width:1024px){.db-pop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.db-pop-grid{grid-template-columns:1fr;gap:18px}.db-pop-grid>article.post{margin:0 -24px!important;border-radius:0;border-left:0!important;border-right:0!important}.PopularPosts>h3.title{font-size:24px!important}}
+.db-page .db-toc,.db-page .db-meta{display:none!important}
 /*categories*/
 .db-cats{margin:0 0 48px}
 .db-cats-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 18px}
@@ -253,6 +254,7 @@ a.dbc-btn.dark{background:#5b21b6;color:#fff!important}
 document.addEventListener('DOMContentLoaded',function(){
   var path=location.pathname, isPost=/\.html$/.test(path), isHome=(path==='/'||path==='')&&!/updated-max|max-results|[?&]q=|label/.test(location.search);
   document.body.classList.add(isPost?'db-post':'db-list');
+  if(/^\/p\//.test(path))document.body.classList.add('db-page');
   var C='https://dramebaaj.com/ai-video-creation-course-self-paced', L='https://dramebaaj.com/ai-video-creation-course',
       E='https://dramebaaj.com/editing-os/', A='/p/about-krishan-kant-arora-and-dramebaaj.html', PC='/p/ai-video-creation-course-self-paced.html', PL='/p/ai-video-creation-course-live.html', PE='/p/dramebaaj-editing-os.html',
       LOGO='https://cdn.jsdelivr.net/gh/krrisharora/dramebaaj-blog-assets@main/brand/logo.png';
