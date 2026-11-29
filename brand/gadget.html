@@ -210,6 +210,9 @@ a.dbc-btn.dark{background:#5b21b6;color:#fff!important}
 @media(max-width:1024px){.db-pop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.db-pop-grid{grid-template-columns:1fr;gap:18px}.db-pop-grid>article.post{margin:0 -24px!important;border-radius:0;border-left:0!important;border-right:0!important}.PopularPosts>h3.title{font-size:24px!important}}
 .db-page .db-toc,.db-page .db-meta{display:none!important}
+.db-page-cover{display:block;width:calc(100% + 104px)!important;max-width:none!important;height:auto!important;margin:-44px -52px 30px!important;border-radius:20px 20px 0 0!important;box-shadow:none!important;border:0!important}
+@media(max-width:700px){.db-page-cover{width:calc(100% + 40px)!important;margin:-26px -20px 22px!important;border-radius:0!important}}
+@media(max-width:640px){.db-page-cover{width:calc(100% + 48px)!important;margin:-26px -24px 22px!important}}
 /*categories*/
 .db-cats{margin:0 0 48px}
 .db-cats-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 18px}
@@ -255,6 +258,8 @@ document.addEventListener('DOMContentLoaded',function(){
   var path=location.pathname, isPost=/\.html$/.test(path), isHome=(path==='/'||path==='')&&!/updated-max|max-results|[?&]q=|label/.test(location.search);
   document.body.classList.add(isPost?'db-post':'db-list');
   if(/^\/p\//.test(path))document.body.classList.add('db-page');
+  var pcov=document.querySelector('.dbc-hero > img'), pcard=document.querySelector('.post-outer-container');
+  if(pcov&&pcard){pcov.className='db-page-cover';pcard.insertBefore(pcov,pcard.firstChild);}
   var C='https://dramebaaj.com/ai-video-creation-course-self-paced', L='https://dramebaaj.com/ai-video-creation-course',
       E='https://dramebaaj.com/editing-os/', A='/p/about-krishan-kant-arora-and-dramebaaj.html', PC='/p/ai-video-creation-course-self-paced.html', PL='/p/ai-video-creation-course-live.html', PE='/p/dramebaaj-editing-os.html',
       LOGO='https://cdn.jsdelivr.net/gh/krrisharora/dramebaaj-blog-assets@main/brand/logo.png';
