@@ -231,6 +231,8 @@ a.dbc-btn.dark{background:#5b21b6;color:#fff!important}
 .db-course.main{border:2px solid #7c3aed}
 @media(max-width:1024px){.db-course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.db-course-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;gap:14px;margin:0 -24px;padding:4px 24px 14px;scrollbar-width:none}.db-course-grid::-webkit-scrollbar{display:none}.db-course-grid:after{content:'';flex:0 0 10px}.db-course{flex:0 0 84%;scroll-snap-align:start}.db-course:hover{transform:none}}
+.dbc-card video.dbc-vid{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#0f172a}
+video.db-page-cover{background:#0f172a;aspect-ratio:16/9}
 /*categories*/
 .db-cats{margin:0 0 48px}
 .db-cats-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 18px}
@@ -276,7 +278,7 @@ document.addEventListener('DOMContentLoaded',function(){
   var path=location.pathname, isPost=/\.html$/.test(path), isHome=(path==='/'||path==='')&&!/updated-max|max-results|[?&]q=|label/.test(location.search);
   document.body.classList.add(isPost?'db-post':'db-list');
   if(/^\/p\//.test(path))document.body.classList.add('db-page');
-  var pcov=document.querySelector('.dbc-hero > img')||(isPost&&document.querySelector('.post-outer-container .post-body img[width="1200"]')), pcard=document.querySelector('.post-outer-container');
+  var pcov=document.querySelector('.dbc-hero > video, .dbc-hero > img')||(isPost&&document.querySelector('.post-outer-container .post-body img[width="1200"]')), pcard=document.querySelector('.post-outer-container');
   if(pcov&&pcard){pcov.className='db-page-cover';pcard.insertBefore(pcov,pcard.firstChild);}
   var C='https://dramebaaj.com/ai-video-creation-course-self-paced', L='https://dramebaaj.com/ai-video-creation-course',
       E='https://dramebaaj.com/editing-os/', A='/p/about-krishan-kant-arora-and-dramebaaj.html', PC='/p/ai-video-creation-course-self-paced.html', PL='/p/ai-video-creation-course-live.html', PE='/p/dramebaaj-editing-os.html',
