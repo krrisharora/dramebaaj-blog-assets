@@ -18,6 +18,8 @@
      "img": "https://cdn.dramebaaj.com/editing-os/page/assets/walkthrough-poster.jpg",
      "tag": "AI REEL EDITOR", "t": "Dramebaaj Editing OS",
      "d": "Raw clips in, finished reel out: cuts, captions, motion graphics and sound, inside Claude or Antigravity.",
-     "p": "₹499/mo", "o": "₹999"}
+     "p": "₹499/mo", "o": "₹999"},
+    {"key": "dramebaaj-edit", "official": "https://edit.dramebaaj.com/", "u": "/p/dramebaaj-edit-ai-reel-editor.html", "img": "https://cdn.jsdelivr.net/gh/krrisharora/dramebaaj-blog-assets@main/pages/dramebaaj-edit-cover.jpg", "tag": "NEW · EDIT ON YOUR PHONE", "t": "Dramebaaj Edit", "d": "An AI reel editor in your phone's browser: add clips, pick a style, get captions, motion graphics and sound.", "p": "Free to start", "o": ""},
+    {"key": "sell-your-course", "official": "https://dramebaaj.com/sell-your-course", "u": "/p/sell-your-course-online.html", "img": "https://cdn.jsdelivr.net/gh/krrisharora/dramebaaj-blog-assets@main/pages/sell-course-cover.jpg", "tag": "FOR TEACHERS", "t": "Sell Your Course on Dramebaaj", "d": "Have a skill to teach? Get a sales page, payments, class booking and certificates. Free to join.", "p": "Keep 80%", "o": ""}
   ]
 }
